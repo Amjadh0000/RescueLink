@@ -1,0 +1,26 @@
+PASS | 01 Register beneficiary
+PASS | 02 Search registered beneficiary
+PASS | 03 Reject duplicate beneficiary ID
+PASS | 04 Critical medical request enters priority queue
+PASS | 05 Critical first and equal-priority arrival order
+PASS | 06 Process first critical request
+PASS | 07 Inventory updated: warehouse -5, North +5
+PASS | 08 Stable urgent ordering
+PASS | 09 Normal requests processed FIFO
+PASS | 10 Archive search and delete
+PASS | 11 Reject processing empty queues
+PASS | 12 Reject unknown beneficiary
+PASS | 13 Reject negative inventory quantity
+PASS | 14 Insufficient stock leaves request pending
+PASS | 15 Bag add/search/remove/full
+PASS | 16 Circular volunteer rotation wraps
+PASS | 17 Stack LIFO, overflow and underflow
+PASS | 18 Circular queue reuses slots and handles boundaries
+PASS | 19 Deque both ends and empty
+PASS | 20 All three BST traversals
+PASS | 21 Priority queue full and empty
+PASS | 22 FIFO empty boundary
+PASS | 23 Archive single-node deletion
+PASS | 24 Direct distribution
+PASS | 25 Reject excessive distribution
+ALL 25 CHECKS PASSED
